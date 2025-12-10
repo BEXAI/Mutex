@@ -1,0 +1,127 @@
+{
+  "locked": false,
+  "holder_id": null,
+  "locked_at": null,
+  "lock_expires_at": null,
+  "target_files": [],
+  "operation_type": null,
+  "queue": [],
+  "history": [
+    {
+      "agent_id": "Test_Agent_01",
+      "operation_type": "write",
+      "target_files": [
+        "test_file.py"
+      ],
+      "intent": "Testing basic lock functionality",
+      "changes_summary": "Test completed successfully",
+      "started_at": "2025-12-03T08:33:57.009881+00:00",
+      "completed_at": "2025-12-03T08:33:57.016048+00:00",
+      "duration_seconds": 0.01,
+      "status": "completed",
+      "checksum": "e3b0c44298fc1c14"
+    },
+    {
+      "agent_id": "Agent_Alpha",
+      "operation_type": "write",
+      "target_files": [
+        "shared_file.py"
+      ],
+      "intent": "Agent Alpha working",
+      "changes_summary": "Alpha done",
+      "started_at": "2025-12-03T08:33:57.020119+00:00",
+      "completed_at": "2025-12-03T08:33:57.024047+00:00",
+      "duration_seconds": 0.0,
+      "status": "completed",
+      "checksum": "e3b0c44298fc1c14"
+    },
+    {
+      "agent_id": "Agent_Beta",
+      "operation_type": "write",
+      "target_files": [
+        "shared_file.py"
+      ],
+      "intent": "Agent Beta retry",
+      "changes_summary": "Beta done",
+      "started_at": "2025-12-03T08:33:57.027370+00:00",
+      "completed_at": "2025-12-03T08:33:57.030824+00:00",
+      "duration_seconds": 0.0,
+      "status": "completed",
+      "checksum": "e3b0c44298fc1c14"
+    },
+    {
+      "agent_id": "History_Test_Agent",
+      "operation_type": "write",
+      "target_files": [
+        "file_0.py"
+      ],
+      "intent": "Operation 0",
+      "changes_summary": "Completed operation 0",
+      "started_at": "2025-12-03T08:33:57.034151+00:00",
+      "completed_at": "2025-12-03T08:33:57.137555+00:00",
+      "duration_seconds": 0.1,
+      "status": "completed",
+      "checksum": "e3b0c44298fc1c14"
+    },
+    {
+      "agent_id": "History_Test_Agent",
+      "operation_type": "write",
+      "target_files": [
+        "file_1.py"
+      ],
+      "intent": "Operation 1",
+      "changes_summary": "Completed operation 1",
+      "started_at": "2025-12-03T08:33:57.142370+00:00",
+      "completed_at": "2025-12-03T08:33:57.246182+00:00",
+      "duration_seconds": 0.1,
+      "status": "completed",
+      "checksum": "e3b0c44298fc1c14"
+    },
+    {
+      "agent_id": "History_Test_Agent",
+      "operation_type": "write",
+      "target_files": [
+        "file_2.py"
+      ],
+      "intent": "Operation 2",
+      "changes_summary": "Completed operation 2",
+      "started_at": "2025-12-03T08:33:57.251144+00:00",
+      "completed_at": "2025-12-03T08:33:57.356046+00:00",
+      "duration_seconds": 0.1,
+      "status": "completed",
+      "checksum": "e3b0c44298fc1c14"
+    },
+    {
+      "agent_id": "Reentrant_Agent",
+      "operation_type": "write",
+      "target_files": [
+        "main.py"
+      ],
+      "intent": "First acquire",
+      "changes_summary": "Done with reentrant test",
+      "started_at": "2025-12-03T08:33:57.361419+00:00",
+      "completed_at": "2025-12-03T08:33:57.365137+00:00",
+      "duration_seconds": 0.0,
+      "status": "completed",
+      "checksum": "e3b0c44298fc1c14"
+    },
+    {
+      "agent_id": "Locked_Agent",
+      "operation_type": "write",
+      "target_files": [
+        "critical.py"
+      ],
+      "changes_summary": "FORCE RELEASED by Admin_Agent",
+      "started_at": "2025-12-03T08:33:57.368689+00:00",
+      "completed_at": "2025-12-03T08:33:57.371955+00:00",
+      "duration_seconds": 0.003269195556640625,
+      "status": "force_released"
+    }
+  ],
+  "config": {
+    "lock_timeout_seconds": 300,
+    "max_history_entries": 100,
+    "auto_cleanup_enabled": true
+  },
+  "intent": null
+}
